@@ -1,0 +1,562 @@
+[
+  {
+    "file": "index.html",
+    "hash": "860c797977ac11e471efd94201f6befd"
+  },
+  {
+    "file": "static/css/CrashView-20132bb7.css",
+    "hash": "4dd1e1bada8b93471c209d20b74ff6d7"
+  },
+  {
+    "file": "static/css/HistoryWindow-7fc179f3.css",
+    "hash": "79d01661ef2d75ce167c556eef203577"
+  },
+  {
+    "file": "static/css/index-bbbc7407.css",
+    "hash": "fa680edd546ca813146cc483c49e895a"
+  },
+  {
+    "file": "static/css/PlinkoView-24123ca1.css",
+    "hash": "54514d3960158bf5557ca8829b90f4f8"
+  },
+  {
+    "file": "static/css/RouletteView-57c094ec.css",
+    "hash": "63bf3e378bb78a9a1cf88338f09cfdad"
+  },
+  {
+    "file": "static/favicon.ico",
+    "hash": "59c2197e413c19f0449375e24f40eec9"
+  },
+  {
+    "file": "static/fonts/game.ttf",
+    "hash": "891c61b61fd736c2cbfc1ede6a5d08f7"
+  },
+  {
+    "file": "static/fonts/Gilroy-Bold.ttf",
+    "hash": "331331c16ef275a3b85ad25c1e990f54"
+  },
+  {
+    "file": "static/fonts/Gilroy-Bold.woff",
+    "hash": "d01b69a29cf5d6c4d61b6ca9a2f4d838"
+  },
+  {
+    "file": "static/fonts/Gilroy-Bold.woff2",
+    "hash": "b2b428ae8458b9e424b02a28d94b179b"
+  },
+  {
+    "file": "static/fonts/Gilroy-Light.woff",
+    "hash": "ef3d6f936e4825929a849b16abeac0ec"
+  },
+  {
+    "file": "static/fonts/Gilroy-Medium.ttf",
+    "hash": "8c2aef369e5b32889ce54949b6953513"
+  },
+  {
+    "file": "static/fonts/Gilroy-Medium.woff",
+    "hash": "ff62c63fe95f2f4735b33552548f59cb"
+  },
+  {
+    "file": "static/fonts/Gilroy-Medium.woff2",
+    "hash": "81d5829602f2da4f88ab7c8e503265c2"
+  },
+  {
+    "file": "static/fonts/Gilroy-Regular.ttf",
+    "hash": "80908299ed40c41e808866177ddad419"
+  },
+  {
+    "file": "static/fonts/Gilroy-Regular.woff",
+    "hash": "b963b73c1c9b881a10faf8b4d363b85b"
+  },
+  {
+    "file": "static/fonts/Gilroy-Regular.woff2",
+    "hash": "58ca0ae9b24f84bf3687744bb1eda63a"
+  },
+  {
+    "file": "static/fonts/Gilroy-SemiBold.ttf",
+    "hash": "82525e00dc7476d61aac2addc399baf0"
+  },
+  {
+    "file": "static/fonts/Gilroy-SemiBold.woff",
+    "hash": "f963a6f255db09bda331796c726e820c"
+  },
+  {
+    "file": "static/fonts/Gilroy-SemiBold.woff2",
+    "hash": "9996e85b40a6cc1ae0aee6b35a00eb34"
+  },
+  {
+    "file": "static/gif/bet-f5e6e86e.gif",
+    "hash": "2473bbc292e256a9e18a250832110605"
+  },
+  {
+    "file": "static/gif/Loading2-c58cdf08.gif",
+    "hash": "5ed773523c6cd3f7d53b6aa04595dc68"
+  },
+  {
+    "file": "static/gif/roulette_help-6355fd45.gif",
+    "hash": "f7861359961d29a33fb0028452401635"
+  },
+  {
+    "file": "static/js/CrashView-e6bd3420.js",
+    "hash": "54823fe4c8a835ed4c50000075e24da1"
+  },
+  {
+    "file": "static/js/CrashView-legacy-116a4cc9.js",
+    "hash": "cd2c6e1c2f8d503a8472cf90b8283987"
+  },
+  {
+    "file": "static/js/DepositView-d3bca501.js",
+    "hash": "210784dd8ef21566625b4852a1c1807e"
+  },
+  {
+    "file": "static/js/DepositView-legacy-49257032.js",
+    "hash": "785612294774cd0ee11333cde1080ac7"
+  },
+  {
+    "file": "static/js/HistoryWindow-13fc5c4b.js",
+    "hash": "d9a536514de9cbb3b880ca3aeb85ce13"
+  },
+  {
+    "file": "static/js/HistoryWindow-legacy-d5ad56dd.js",
+    "hash": "9c1f183035ba7a59a6a9c968455bf992"
+  },
+  {
+    "file": "static/js/index-f09fd362.js",
+    "hash": "d97f4fcdc0c1cdafd8f23338b4c868b3"
+  },
+  {
+    "file": "static/js/index-legacy-221efbcb.js",
+    "hash": "0ccb9e8ff4f6a90d9d7640f0919d4754"
+  },
+  {
+    "file": "static/js/PlinkoView-5ea92bc9.js",
+    "hash": "a9def649fa6a5c3fdfb42999b4ba18c4"
+  },
+  {
+    "file": "static/js/PlinkoView-legacy-f7435de9.js",
+    "hash": "dc4637843e55f876096bd0ebea7b9cf2"
+  },
+  {
+    "file": "static/js/polyfills-legacy-f694f297.js",
+    "hash": "bd1f59c24b097d23f0f635bdee862606"
+  },
+  {
+    "file": "static/js/preinstall.js",
+    "hash": "eaa69adb859873b25b71321a5d3f6376"
+  },
+  {
+    "file": "static/js/RouletteView-0290de60.js",
+    "hash": "fd8e3a5e80af3841f4d3aaac30af16ed"
+  },
+  {
+    "file": "static/js/RouletteView-legacy-bba280e3.js",
+    "hash": "d80a118aaaa0c187650ff2f989d03164"
+  },
+  {
+    "file": "static/mp4/bind_upi-23a69d84.mp4",
+    "hash": "071558d098e7c7544f3ac19481f82cb0"
+  },
+  {
+    "file": "static/mp4/indus-5876ed3b.mp4",
+    "hash": "b5571396ded921c0dcaf35932e197529"
+  },
+  {
+    "file": "static/mp4/inr-05ad4cf6.mp4",
+    "hash": "5871368f2c7954afd9569b77e6b2c464"
+  },
+  {
+    "file": "static/mp4/usdt-83d1ad14.mp4",
+    "hash": "37a5d4d669ecabb836e40ba3fb06c8bb"
+  },
+  {
+    "file": "static/png/activity_crash-ec6019f1.png",
+    "hash": "34b70f3879fafc5b88ecbe4ffeb4e871"
+  },
+  {
+    "file": "static/png/activity_game-8bb775e3.png",
+    "hash": "8d3cc5db64c44e84eb96a5139fa9fc45"
+  },
+  {
+    "file": "static/png/activity_invite-301e8ce8.png",
+    "hash": "270888b2cd21adeaa7d2d682d5e0513e"
+  },
+  {
+    "file": "static/png/activity_recharge-7b28ea56.png",
+    "hash": "ff8dd8b002a75d0dfa8775ab79f5c31f"
+  },
+  {
+    "file": "static/png/airtel-cde41969.png",
+    "hash": "108d3a1cde7048b272934f47f825e5de"
+  },
+  {
+    "file": "static/png/bank-ad9a0771.png",
+    "hash": "676b90f93ab0b6206f6ad147940b5398"
+  },
+  {
+    "file": "static/png/bank-edit-cce60f00.png",
+    "hash": "67f43c586d2c5c413bd31dfcbebfef61"
+  },
+  {
+    "file": "static/png/banner_game-17fe4e68.png",
+    "hash": "471e51e30f434ff4c040d60d72dd6300"
+  },
+  {
+    "file": "static/png/banner_invite_new-6eee87a0.png",
+    "hash": "42a6c4645b060de9c03f64aa2c1099c3"
+  },
+  {
+    "file": "static/png/banner_invite-489f3621.png",
+    "hash": "dc6283e5468946032c566c014c1da237"
+  },
+  {
+    "file": "static/png/banner_new-e1aff2b1.png",
+    "hash": "cb48fd0f9253ca933674873bcce90ee1"
+  },
+  {
+    "file": "static/png/banner_recharge-e83f4d26.png",
+    "hash": "71279b69fbf42195f4edeed8f247f8bc"
+  },
+  {
+    "file": "static/png/bg_all-c7fd5b60.png",
+    "hash": "078e6c54f843efcdff99f646f3cdc134"
+  },
+  {
+    "file": "static/png/bg_newbie-02eddf69.png",
+    "hash": "40af6ba2b2332eddc7287d1d171155e0"
+  },
+  {
+    "file": "static/png/btn_bet-20f6e0ab.png",
+    "hash": "9c40626be842e481449851305f5b2f7e"
+  },
+  {
+    "file": "static/png/chart-36f081cf.png",
+    "hash": "fd08a8ab296ca407b95a99ea441a0838"
+  },
+  {
+    "file": "static/png/clouds-28ac833b.png",
+    "hash": "ae8bfd1a252d8cc7f5c67e3df1049190"
+  },
+  {
+    "file": "static/png/empty_upi-0015ba26.png",
+    "hash": "98d71b6d7b84e74746a05f748aa40995"
+  },
+  {
+    "file": "static/png/empty-c50f9a5c.png",
+    "hash": "bbb275590f96be20e38a9032efbc49ee"
+  },
+  {
+    "file": "static/png/esaf-ca620e85.png",
+    "hash": "2adf96d8cf9cab493edc1c214532f6de"
+  },
+  {
+    "file": "static/png/facebook-c674da90.png",
+    "hash": "9f23c6b9694c1c462f9083712399ad1e"
+  },
+  {
+    "file": "static/png/freecharge-80cf0682.png",
+    "hash": "eaa96f90075d39e86603d911e7c0fea0"
+  },
+  {
+    "file": "static/png/game_crash-10b7c85c.png",
+    "hash": "ba047c2cefffbd94c8164743591d1de3"
+  },
+  {
+    "file": "static/png/game_gold-7d17a2fc.png",
+    "hash": "a5ce2aa20db7c2ce6627d07c92af611b"
+  },
+  {
+    "file": "static/png/game_plinko-6a9f5a4d.png",
+    "hash": "13a21b9fbaa4140515fa1f74b900d2a2"
+  },
+  {
+    "file": "static/png/game_roulette-7ae90cda.png",
+    "hash": "35e3d4731c5c51dfe29ae920a009b278"
+  },
+  {
+    "file": "static/png/game_slots-738630dc.png",
+    "hash": "b757c40475d30d6cf7ebb7a3a787540f"
+  },
+  {
+    "file": "static/png/help-be7650ae.png",
+    "hash": "74334149908f129d6802cfd6f63a332c"
+  },
+  {
+    "file": "static/png/history-e03f930c.png",
+    "hash": "5b69c7a9da0319290a372feb9108477c"
+  },
+  {
+    "file": "static/png/home_freecharge-0cdab57a.png",
+    "hash": "ead01f2a0dda9e095face2d3c943bb30"
+  },
+  {
+    "file": "static/png/home_phonepe-0e8de21a.png",
+    "hash": "5c2a467b8b344e3d7a993b78ef6c2bac"
+  },
+  {
+    "file": "static/png/home_rs-b002e426.png",
+    "hash": "ed8cfa0a0251bd57ce06384ee97dd583"
+  },
+  {
+    "file": "static/png/home_upis-2dd8db6a.png",
+    "hash": "79d4c06bb02507fe09f28268f0a0b9cb"
+  },
+  {
+    "file": "static/png/home_usdt-3103560a.png",
+    "hash": "a935aa890bd2eb49f0795b20da70c353"
+  },
+  {
+    "file": "static/png/icon_activity_close-2835ece1.png",
+    "hash": "4615ae535866e59b7481c067989a1af2"
+  },
+  {
+    "file": "static/png/icon_first-a929437b.png",
+    "hash": "eeeb88a6b3c025316f48b4e8f60b4ac2"
+  },
+  {
+    "file": "static/png/icon_team_user-b6ffd8e7.png",
+    "hash": "2d8524bae2f0d7edc7ff9218e10577be"
+  },
+  {
+    "file": "static/png/indus-9386a44c.png",
+    "hash": "cfe0c22d87010dc135ae5fd515786961"
+  },
+  {
+    "file": "static/png/Instagram-2e75babe.png",
+    "hash": "ab41d0a2814671f1f8be6edb332bd9b1"
+  },
+  {
+    "file": "static/png/invite-693f1aa3.png",
+    "hash": "e51ece8cb0a1836d9bd6dc3bcb80157e"
+  },
+  {
+    "file": "static/png/iob-cb12a426.png",
+    "hash": "750614f1ee71a6321a8ed2b01e7e20a4"
+  },
+  {
+    "file": "static/png/jio-f99e3d53.png",
+    "hash": "1d1977f2b3690d263cfb7e5efe2512d8"
+  },
+  {
+    "file": "static/png/language-fc8b405a.png",
+    "hash": "b0eb54472aa61d2a18563ccec6d7f2a5"
+  },
+  {
+    "file": "static/png/logo_1-96b33862.png",
+    "hash": "fa8dba02235366b5044efb99a7ae1abb"
+  },
+  {
+    "file": "static/png/logo-e19c9620.png",
+    "hash": "b0f9cad4a32cd594ea56070571bf8e2e"
+  },
+  {
+    "file": "static/png/me_game-3d598eef.png",
+    "hash": "5222d4be7800318e9f70d343777041c8"
+  },
+  {
+    "file": "static/png/mine_profile-d5011007.png",
+    "hash": "18286270349167d13109a435be6fa514"
+  },
+  {
+    "file": "static/png/mobikwik-9da9c28d.png",
+    "hash": "c9ee1212305ed59968063c82db3d1d8b"
+  },
+  {
+    "file": "static/png/pan-46724759.png",
+    "hash": "969418be1f59ed7ac99e9ba5513df232"
+  },
+  {
+    "file": "static/png/payment-6946c957.png",
+    "hash": "979e35811c12e1fd86ae368eff46edf9"
+  },
+  {
+    "file": "static/png/phonepe-7ff76e88.png",
+    "hash": "3bb918e3b522d033493d082b0a43b2fd"
+  },
+  {
+    "file": "static/png/qr_bg-5b22ae59.png",
+    "hash": "e974077beeff5382de2dfd2020c7db7d"
+  },
+  {
+    "file": "static/png/roulette_chart-3fbce819.png",
+    "hash": "03c58bddd083a60f89a94e7c156ec6c1"
+  },
+  {
+    "file": "static/png/roulette_close-5b9edc02.png",
+    "hash": "688e5d701d2db4401848eb17ce065aed"
+  },
+  {
+    "file": "static/png/roulette_gold-d6a1f2d3.png",
+    "hash": "05cd09bcf63103fed4f4724101341f32"
+  },
+  {
+    "file": "static/png/roulette_history-43ca8da0.png",
+    "hash": "c4a136f80e0191b1f0bdd88bec9c06c8"
+  },
+  {
+    "file": "static/png/roulette_play-bbe4509f.png",
+    "hash": "4fce773701ecdb2c47e14cc326660ae6"
+  },
+  {
+    "file": "static/png/roulette_reset-7ec66027.png",
+    "hash": "a5e91596f70c9e6b34cfad9da4951481"
+  },
+  {
+    "file": "static/png/roulette_reward-25f57a55.png",
+    "hash": "25339a2410095e5ec568a3d574109a25"
+  },
+  {
+    "file": "static/png/roulette_title-3b591b8c.png",
+    "hash": "7e537db1c1de210e08a534086e4123bd"
+  },
+  {
+    "file": "static/png/roulette_top_bg-1e88ccca.png",
+    "hash": "4f3809fd10b35d5350c69dd420e092ba"
+  },
+  {
+    "file": "static/png/roulette-bg-8a8abe88.png",
+    "hash": "ce04be8192b43f974af67fa3d9ea9f73"
+  },
+  {
+    "file": "static/png/roulette-bg1-05849cb7.png",
+    "hash": "8cefad78db15db72f83522fdea438225"
+  },
+  {
+    "file": "static/png/roulette-bg2-3ceb93c1.png",
+    "hash": "2397b2aaea7b329e8e8afffbea97dfc3"
+  },
+  {
+    "file": "static/png/roulette-btn-bcdb4433.png",
+    "hash": "fa09788bb04f2b8b3418a196a52b4132"
+  },
+  {
+    "file": "static/png/share-bg-2e4caf9a.png",
+    "hash": "7d114a1805a45f9ab578e4253795ff88"
+  },
+  {
+    "file": "static/png/share-btn-367419ac.png",
+    "hash": "6475e15c04042230dfe89ccec1b9696c"
+  },
+  {
+    "file": "static/png/step_finish-4ca6b407.png",
+    "hash": "1f4a5c0528530df292585ad0b1fe2d84"
+  },
+  {
+    "file": "static/png/step1_active-05fee904.png",
+    "hash": "c2e7a89b735bd6c7b2960b9f360ccf0b"
+  },
+  {
+    "file": "static/png/step1_inactive-f14ea8d6.png",
+    "hash": "a0aa82ab81feb8ce821897ccf4f1a6b0"
+  },
+  {
+    "file": "static/png/step2_active-6bcb08d2.png",
+    "hash": "c36f5ac337fcacc5b5cfb49d19c49180"
+  },
+  {
+    "file": "static/png/step2_inactive-0b3d354d.png",
+    "hash": "ee1ca9859edad55f7cd6c452c76741a1"
+  },
+  {
+    "file": "static/png/step3_active-70b9558e.png",
+    "hash": "2f13f8c47a3ed8a5cc051a497c04d386"
+  },
+  {
+    "file": "static/png/step3_inactive-ac4e9192.png",
+    "hash": "2f7a8ed6b91689ce17987f3afbe2cfd6"
+  },
+  {
+    "file": "static/png/step4_active-24151640.png",
+    "hash": "50c85af947cf35fe227af1e0c563f5ca"
+  },
+  {
+    "file": "static/png/step4_inactive-04120abf.png",
+    "hash": "6e928c856eac1ff03404c7a01031c4b4"
+  },
+  {
+    "file": "static/png/step5_active-b7266e67.png",
+    "hash": "9dfcefb93f20725f0fc24173df662bf2"
+  },
+  {
+    "file": "static/png/step5_inactive-dce61469.png",
+    "hash": "50d8c20a5ab094b231bb468a1dcf094b"
+  },
+  {
+    "file": "static/png/telegram_bind-e0bf694b.png",
+    "hash": "651fe7b74a99d6582cfb51a78ffb341a"
+  },
+  {
+    "file": "static/png/telegram_unbind-45fda9d1.png",
+    "hash": "e7fb913971ca4880d93c22b4483ea741"
+  },
+  {
+    "file": "static/png/telegram-bc79d543.png",
+    "hash": "8967c418781f558f249f84faffbc8e02"
+  },
+  {
+    "file": "static/png/upi_finish-c3293d56.png",
+    "hash": "200b838beaeb1e02b559563b4db45937"
+  },
+  {
+    "file": "static/png/utkarsh-6bc65b13.png",
+    "hash": "4a595de22a53cf9b14d957f2cf8e2a63"
+  },
+  {
+    "file": "static/png/whatsapp-081aabb2.png",
+    "hash": "59411e9e3f7bb215378a4fc5b2d653af"
+  },
+  {
+    "file": "static/svg/crashClose-d704d7b3.svg",
+    "hash": "30af7bd9889887d491f9a5e8de6ca8ee"
+  },
+  {
+    "file": "static/svg/crashReset-eafd2968.svg",
+    "hash": "05db0c6dd810597961717f6ddfd845a8"
+  },
+  {
+    "file": "static/svg/explosion-37ec0f24.svg",
+    "hash": "b533291e5b8890ad431a8c77d40d0447"
+  },
+  {
+    "file": "static/ttf/game-fac5b589.ttf",
+    "hash": "891c61b61fd736c2cbfc1ede6a5d08f7"
+  },
+  {
+    "file": "static/ttf/Gilroy-Bold-0b1f5147.ttf",
+    "hash": "331331c16ef275a3b85ad25c1e990f54"
+  },
+  {
+    "file": "static/ttf/Gilroy-Medium-0b7007ee.ttf",
+    "hash": "8c2aef369e5b32889ce54949b6953513"
+  },
+  {
+    "file": "static/ttf/Gilroy-SemiBold-cbba673e.ttf",
+    "hash": "82525e00dc7476d61aac2addc399baf0"
+  },
+  {
+    "file": "static/woff/Gilroy-Bold-c89bf9f5.woff",
+    "hash": "d01b69a29cf5d6c4d61b6ca9a2f4d838"
+  },
+  {
+    "file": "static/woff/Gilroy-Medium-28c53473.woff",
+    "hash": "ff62c63fe95f2f4735b33552548f59cb"
+  },
+  {
+    "file": "static/woff/Gilroy-Regular-cc3f17c8.woff",
+    "hash": "b963b73c1c9b881a10faf8b4d363b85b"
+  },
+  {
+    "file": "static/woff/Gilroy-SemiBold-25da0134.woff",
+    "hash": "f963a6f255db09bda331796c726e820c"
+  },
+  {
+    "file": "static/woff2/Gilroy-Bold-e6e6beea.woff2",
+    "hash": "b2b428ae8458b9e424b02a28d94b179b"
+  },
+  {
+    "file": "static/woff2/Gilroy-Medium-e6ae79c9.woff2",
+    "hash": "81d5829602f2da4f88ab7c8e503265c2"
+  },
+  {
+    "file": "static/woff2/Gilroy-SemiBold-63408559.woff2",
+    "hash": "9996e85b40a6cc1ae0aee6b35a00eb34"
+  }
+]

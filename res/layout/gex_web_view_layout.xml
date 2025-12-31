@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/layout_title" android:background="#ff222222" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include layout="@layout/gex_commonheader" />
+    </RelativeLayout>
+    <View android:background="#ffececec" android:layout_width="fill_parent" android:layout_height="0.8000001dip" />
+    <ProgressBar android:id="@id/web_load_progress" android:layout_width="fill_parent" android:layout_height="3.0dip" android:max="100" android:indeterminateOnly="false" android:progressDrawable="@drawable/gex_loading_progress" style="?android:progressBarStyleHorizontal" />
+    <LinearLayout android:gravity="center_horizontal" android:background="@color/base_color_text_white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:textColor="@color/base_color_text_white" android:id="@id/get_button" android:background="@color/blue_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Get" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_webview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

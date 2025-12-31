@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" style="@style/horizontal_fill"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/progress_view_pb" android:background="@color/color_main_bg" android:layout_width="fill_parent" android:layout_height="50.0px" android:layout_marginLeft="50.0dip" android:layout_marginTop="13.0dip" android:layout_marginRight="50.0dip" android:layout_alignParentBottom="true" android:backgroundTint="@color/color_main_bg" style="@style/progress_btb" />
+</LinearLayout>
